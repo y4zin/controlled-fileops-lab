@@ -1,0 +1,23 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime state and user data
+workspace/
+temp_uploads/
+users_log.txt
+*.log
+
+# Archives and editor metadata
+*.zip
+.DS_Store
+.vscode/
+.idea/
